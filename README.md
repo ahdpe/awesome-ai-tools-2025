@@ -37,6 +37,7 @@
 - [Anthropic Claude 3](https://www.anthropic.com/) – огромный контекст + генерация.  
 - [Mistral AI](https://mistral.ai/) – быстрые открытые и коммерческие модели.  
 - [Cohere](https://cohere.com/) – NLP-модели для генерации и поиска.  
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) – бесплатный Remote MCP-сервер без авторизации (`https://healthvietnam.com/mcp`), 5 навыков `SKILL.md` и 37 клинических калькуляторов/справочников на 8 языках.  
 
 ---
 
