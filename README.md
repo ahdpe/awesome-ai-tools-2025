@@ -74,6 +74,7 @@
 
 ## ✍️ AI Writing & Content
 - [WizGenerator Story Generator](https://wizgenerator.com/tools/story-generator/) – бесплатный браузерный генератор историй с настройками промпта, жанра, тона и длины; регистрация не требуется.  
+- [Sofia](https://www.sofia-post.com/en) – создание подписей к фотографиям и планирование публикаций в соцсетях через WhatsApp.
 
 ---
 
